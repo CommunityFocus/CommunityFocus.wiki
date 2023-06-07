@@ -1,0 +1,1 @@
+Please see the CONTRIBUTING.md file located at [https://github.com/CommunityFocus/CommunityFocus/blob/main/.github/CONTRIBUTING.md](https://github.com/CommunityFocus/CommunityFocus/blob/main/.github/CONTRIBUTING.md)
